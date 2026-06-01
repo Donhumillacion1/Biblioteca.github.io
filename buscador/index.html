@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Biblioteca Escolar</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="portada">
+
+
+    </div>
+
+    <div class="cards" id="cards">
+
+        <div class="card">
+
+            <h2>Organización</h2>
+
+            <p>
+                La biblioteca permite encontrar
+                libros de manera rápida y ordenada
+                gracias a los estantes y filas.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Aprendizaje</h2>
+
+            <p>
+                Facilita el acceso a materiales
+                educativos importantes para los
+                estudiantes y maestros.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Accesibilidad</h2>
+
+            <p>
+                El buscador ayuda a localizar
+                libros sin necesidad de revisar
+                toda la biblioteca manualmente.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="contenedor">
+
+        <div class="filtros">
+
+            <input
+                type="text"
+                id="buscador"
+                placeholder="Buscar libro..."
+                onkeyup="buscarLibro()"
+            >
+
+            <select id="Estante"
+                    onchange="filtrarEstante()">
+
+                <option value="">
+                    Seleccionar Estante
+                </option>
+
+                <option value="Estante 1">
+                    Estante 1
+                </option>
+
+                <option value="Estante 2">
+                    Estante 2
+                </option>
+
+                <option value="Estante 3">
+                    Estante 3
+                </option>
+
+                <option value="Estante 4">
+                    Estante 4
+                </option>
+
+                <option value="Estante 5">
+                    Estante 5
+                </option>
+
+            </select>
+
+        </div>
+
+        <div id="resultado"></div>
+
+    </div>
+
+    <div class="modal"
+         id="modal">
+
+        <div class="contenido">
+
+            <span class="cerrar"
+                  onclick="cerrar()">
+
+                ×
+
+            </span>
+
+            <h2 id="tituloLibro"></h2>
+
+            <p id="autorLibro"></p>
+
+            <p id="editorialLibro"></p>
+
+            <p id="estanteLibro"></p>
+
+            <p id="filaLibro"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
